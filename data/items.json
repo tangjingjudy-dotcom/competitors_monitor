@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "company": "Miltenyi Biomedicine",
+    "category": "竞品",
+    "source": "web",
+    "title": "Dual-targeting CAR-T therapy, zamto-cel, achieved responses in 80% of patients with relapsed or refractory diffuse large B-cell lymphomaDecember 2026",
+    "url": "https://www.miltenyibiomedicine.com/news-events/press-releases/Dual-targeting-CAR-T-therapy-zamto-cel-achieved-responses-in-80-percent-of-patients-with-relapsed-or-refractory-diffuse-large-B-cell-lymphoma",
+    "date": "",
+    "detail": "来源页: https://www.miltenyibiomedicine.com/news-events/press-releases/",
+    "tier": "priority",
+    "uid": "0daa7f310810c67e",
+    "first_seen": "2026-12-15T20:17:58.734393+00:00"
+  },
+  {
+    "company": "CARsgen (科济药业)",
+    "category": "竞品",
+    "source": "web",
+    "title": "15 Dec 2026 CARsgen Announces Updated Results for CT1190B, CT071 and CT0596 Dec 15, 2026",
+    "url": "https://www.carsgen.com/en/news/20261215/",
+    "date": "",
+    "detail": "来源页: https://www.carsgen.com/en/news/",
+    "tier": "priority",
+    "uid": "b4ee6e88681f0689",
+    "first_seen": "2026-12-15T20:17:58.734393+00:00"
+  },
+  {
+    "company": "Miltenyi Biomedicine (zamto-cel)",
+    "category": "CD19-CD20双靶点CAR-T",
+    "source": "web",
+    "title": "Dual-targeting CAR-T therapy, zamto-cel, achieved responses in 80% of patients with relapsed or refractory diffuse large B-cell lymphomaDecember 2026",
+    "url": "https://www.miltenyibiomedicine.com/news-events/press-releases/Dual-targeting-CAR-T-therapy-zamto-cel-achieved-responses-in-80-percent-of-patients-with-relapsed-or-refractory-diffuse-large-B-cell-lymphoma",
+    "date": "",
+    "detail": "来源页: https://www.miltenyibiomedicine.com/news-events/press-releases/",
+    "tier": "priority",
+    "uid": "5bfc5afde5752fe7",
+    "first_seen": "2026-12-15T20:17:58.734393+00:00"
+  }
+]
