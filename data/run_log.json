@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21T08:15:56.069702+00:00",
-    "duration_sec": 21.2,
-    "companies": 13,
-    "skipped_cadence": 0,
-    "first_run": false,
-    "kept_new": 0,
-    "priority_new": 0,
-    "filtered_noise": 0,
-    "sources": {
-      "sec_ticker_map": {
-        "ok": 1,
-        "error": 0,
-        "raw": 10399
-      },
-      "sec": {
-        "ok": 6,
-        "error": 0,
-        "raw": 116
-      },
-      "rss": {
-        "ok": 0,
-        "error": 1,
-        "raw": 0
-      },
-      "web": {
-        "ok": 7,
-        "error": 5,
-        "raw": 261
-      }
-    }
-  },
-  {
     "timestamp": "2026-11-22T07:58:43.810407+00:00",
     "duration_sec": 20.8,
     "companies": 13,
@@ -955,6 +923,38 @@
       "web": {
         "ok": 7,
         "error": 5,
+        "raw": 262
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-18T06:32:15.464722+00:00",
+    "duration_sec": 21.2,
+    "companies": 13,
+    "skipped_cadence": 0,
+    "first_run": false,
+    "kept_new": 0,
+    "priority_new": 0,
+    "filtered_noise": 0,
+    "sources": {
+      "sec_ticker_map": {
+        "ok": 1,
+        "error": 0,
+        "raw": 10344
+      },
+      "sec": {
+        "ok": 6,
+        "error": 0,
+        "raw": 116
+      },
+      "rss": {
+        "ok": 0,
+        "error": 1,
+        "raw": 0
+      },
+      "web": {
+        "ok": 8,
+        "error": 4,
         "raw": 262
       }
     }
